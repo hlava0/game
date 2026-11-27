@@ -1,0 +1,12 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+engine-core = { git = "https://github.com/hlava0/engine.git" }
+engine-gameplay = { git = "https://github.com/hlava0/engine.git" }
+engine-rhi = { git = "https://github.com/hlava0/engine.git" }
+winit = "0.30"
+env_logger = "0.11"
